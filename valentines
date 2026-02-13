@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 С Днём влюблённых 2026! 💕</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(-45deg, #ff6b9d, #c44569, #f8b500, #ff9ff3);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .stars { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+        .star { position: absolute; width: 2px; height: 2px; background: white; border-radius: 50%; animation: twinkle 2s infinite; }
+        @keyframes twinkle { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+        
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; position: relative; z-index: 10; }
+        
+        h1 { 
+            font-size: clamp(2.5em, 8vw, 5em); 
+            text-align: center; 
+            margin: 30px 0;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+            animation: heartbeat 1.5s infinite;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            14% { transform: scale(1.1); }
+            28% { transform: scale(1.05); }
+            42% { transform: scale(1.12); }
+            70% { transform: scale(1); }
+        }
+        
+        .counter { 
+            background: rgba(255,255,255,0.2); 
+            backdrop-filter: blur(15px);
+            border-radius: 25px; 
+            padding: 25px; 
+            text-align: center; 
+            margin: 30px auto;
+            max-width: 400px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        }
+        .counter h3 { font-size: 1.4em; margin-bottom: 15px; }
+        #days-together { font-size: 2.5em; font-weight: bold; color: #ff4757; }
+        
+        .content { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 50px 0; }
+        max-width: 768px { .content { grid-template-columns: 1fr; } }
+        
+        .card { 
+            background: rgba(255,255,255,0.15); 
+            backdrop-filter: blur(20px); 
+            border-radius: 25px; 
+            padding: 30px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-10px); }
+        
+        .love-message { text-align: center; line-height: 1.6; }
+        .love-message p { font-size: 1.3em; margin: 20px 0; }
+        
+        .tear-card { text-align: center; }
+        .tear-btn { 
+            padding: 20px 40px; 
+            font-size: 1.3em; 
+            background: linear-gradient(45deg, #ff6b9d, #ff8e8e);
+            color: white; 
+            border: none; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            box-shadow: 0 10px 30px rgba(255,107,157,0.4);
+            transition: all 0.3s;
+            margin: 20px 0;
+        }
+        .tear-btn:hover { transform: scale(1.05); box-shadow: 0 15px 40px rgba(255,107,157,0.6); }
+        
+        .guestbook { margin-top: 40px; }
+        .guestbook textarea { 
+            width: 100%; height: 120px; 
+            border: none; border-radius: 15px; 
+            padding: 20px; font-family: inherit;
+            background: rgba(255,255,255,0.9);
+            resize: vertical;
+        }
+        .guestbook button { 
+            width: 100%; padding: 15px; 
+            background: #ff4757; color: white; 
+            border: none; border-radius: 15px; 
+            font-size: 1.1em; cursor: pointer;
+            margin-top: 15px;
+        }
+        .messages { margin-top: 20px; }
+        .message {
+
+
+background: rgba(255,255,255,0.9); 
+            color: #333; 
+            padding: 15px; 
+            border-radius: 15px; 
+            margin-bottom: 10px;
+        }
+        
+        max-width: 768px {
+            .container { padding: 15px; }
+            h1 { margin: 20px 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    
+    <div class="container">
+        <h1>💖 С 14 ФЕВРАЛЯ 2026! 💖</h1>
+        
+        <div class="counter">
+            <h3>Мы вместе</h3>
+            <div id="days-together">748 дней</div>
+            <small>и это только начало нашей истории любви ✨</small>
+        </div>
+        
+        <div class="content">
+            <div class="card love-message">
+                <p>Мой любимый! Ты — моё солнышко, которое согревает каждое утро. С тобой каждый день — как праздник, а 14 февраля — особенный повод сказать: Я ЛЮБЛЮ ТЕБЯ бесконечно! 💕</p>
+                <p>Спасибо за твою улыбку, за твои объятия, за то, что ты есть в моей жизни. Ты — лучшее, что со мной случилось! 🌹</p>
+            </div>
+            
+            <div class="card tear-card">
+                <h3>💝 Разорви валентинку!</h3>
+                <button class="tear-btn" onclick="tearEnvelope()">💌 Открой сюрприз</button>
+                <div id="surprise" style="display:none; margin-top:30px;">
+                    <div style="font-size:2em; color:#ff4757;">Я ТЕБЯ ЛЮБЛЮ! 💖</div>
+                    <p style="margin-top:15px; font-size:1.2em;">Навсегда и ещё чуть-чуть! 😘</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card guestbook">
+            <h3>📝 Оставь своё пожелание</h3>
+            <textarea id="messageInput" placeholder="Напиши что-нибудь романтичное... 💭"></textarea>
+            <button onclick="addMessage()">💕 Отправить</button>
+            <div id="messages" class="messages"></div>
+        </div>
+    </div>
+
+    <script>
+        // Счётчик дней вместе (замени дату на вашу первую встречу)
+        const startDate = new Date('2024-10-01'); // Поменяй на вашу дату!
+        function updateCounter() {
+            const today = new Date();
+            const diffTime = today - startDate;
+            const days = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+            document.getElementById('days-together').textContent = days + ' дней';
+        }
+        updateCounter();
+        setInterval(updateCounter, 24*60*60*1000);
+        
+        // Звёздочки
+        function createStars() {
+            const stars = document.getElementById('stars');
+            for(let i = 0; i < 100; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.animationDelay = Math.random() * 2 + 's';
+                stars.appendChild(star);
+            }
+        }
+        createStars();
+        
+        // Эффект разрыва конверта
+        function tearEnvelope() {
+            const surprise = document.getElementById('surprise');
+            surprise.style.display = 'block';
+            surprise.style.animation = 'heartbeat 1s infinite';
+            setTimeout(() => surprise.style.animation = '', 3000);
+        }
+        
+        // Гостевая книга (локальное хранение)
+        function addMessage() {
+            const input = document.getElementById('messageInput');
+            const text = input.value.trim();
+            if(text) {
+                const messages = JSON.parse(localStorage.getItem('loveMessages') || '[]');
+                messages.unshift({ text, time: new Date().toLocaleString('ru') });
+                localStorage.setItem('loveMessages', JSON.stringify(messages.slice(0,10)));
+                input.value = '';
+                showMessages();
+            }
+        }
+        
+        function showMessages() {
+            const container = document.getElementById('messages');
+            const messages = JSON.parse(localStorage.getItem('loveMessages') || '[]');
+
+
+container.innerHTML = messages.map(msg => 
+                `<div class="message">${msg.text}
+<small>${msg.time}</small></div>`
+            ).join('');
+        }
+        showMessages();
+        
+        // Сердечки при загрузке
+        setTimeout(() => {
+            for(let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '💖';
+                    heart.style.cssText = `
+                        position: fixed; left: ${Math.random()*100}vw; 
+                        top: 100vh; font-size: ${20+Math.random()*30}px;
+                        pointer-events: none; z-index: 100;
+                        animation: floatUp 4s linear forwards;
+                    `;
+                    document.body.appendChild(heart);
+                    setTimeout(() => heart.remove(), 4000);
+                }, i*100);
+            }
+        }, 1000);
+    </style>
+</head>
+<body>
